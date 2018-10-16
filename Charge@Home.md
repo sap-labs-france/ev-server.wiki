@@ -14,7 +14,15 @@ To improve adoption of e-mobility, our customers want to take in charge home cha
 1. The user can see the enrolled home station **as active state**
 
 ## A user wants to see his home transactions
-1. The user goes to CAngels charge@Home page
+1. The user goes to CAngels transaction history page
+1. The user clicks on the toggle 'home only'
+1. The user views his home transactions
+
+## A user wants to declare a refund of his home transactions
+1. The user goes to CAngels transaction history page
+1. The user finds the transaction to refund
+1. The user click on the refund button
+
 
 
 # Requirements
