@@ -147,11 +147,9 @@ configuration than an administrator, restricted to his personal homeStation.
 The user has the authority on who and how his homeStation can used. Badge ids allowed to access the homeStation must be
 distinguished from the user ones. Additional badge ids could not be related to a known user.
 
-The admin is allowed to see user's transactions marked as refunded. The admin is forbidden to access user's homeStation 
+The admin is allowed to see user's transactions marked as refunded. The admin is forbidden to access user's homeStation
 configuraion,logging,... without his agreement. It will require the user to authorize his administrators to access his  
 homeStation configuration.
-
-
 
 **Questions :interrobang::**
 * Do we want to restrict stations to the home of the user only ?
