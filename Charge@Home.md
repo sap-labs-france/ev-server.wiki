@@ -1,5 +1,7 @@
 # Introduction
-To improve adoption of e-mobility, our customers want to take in charge home charging consumptions of employee vehicles. With the management of personal homeStation in CA, charging transactions could be reimbursed (integration to define) to the employee. The benefit in kind remains the employee's responsibility.
+To improve adoption of e-mobility, our customers want to take in charge home charging consumptions of employee vehicles. 
+
+With the management of personal homeStation in CA, charging transactions could be reimbursed (integration to define) to the employee. The benefit in kind remains the employee's responsibility.
 
 # Job Stories
 Here is a list of cases to solve in order to fulfill the
