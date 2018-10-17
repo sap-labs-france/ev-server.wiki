@@ -1,7 +1,5 @@
 # Introduction
-To improve adoption of e-mobility, our customers want to take in charge home charging consumptions of employee vehicles. 
-
-With the management of personal homeStation in CA, charging transactions could be reimbursed (integration to define) to the employee. The benefit in kind remains the employee's responsibility.
+To improve adoption of e-mobility, our customers want to take in charge home charging consumptions of employee vehicles.
 
 # Job Stories
 Here is a list of cases to solve in order to fulfill the
@@ -20,6 +18,14 @@ User journey:
 1. The user can see the enrolled home station **as active state**
 
 **When my homeStation is enrolled I want to access its configuration on CA so I can administrate it from anywhere.**
+
+User journey:
+1. The user goes to CA charge@Home page
+1. The user click on section "My chargers"
+1. The user select the charger to configure
+1. The user can change his charger configuration
+
+**When my homeStation is enrolled I want to choose some lists of badge ids so I can control who can connect to it.**
 
 User journey:
 1. The user goes to CA charge@Home page
@@ -89,9 +95,42 @@ User journey:
 1. The colleague is not refunded for this transaction
 1. The colleague is impacted with benefit in kind on his payroll statement
 
+
 ### Foreigner usage of homeStation
-**When someone use another badge on my home station I want to be notified so I can choose to allow it or not.**
+**When someone uses an unknown badge on my home station I want to be notified so I can choose to allow it or not.**
 
-**When someone use another badge on my home station I want CA to accept it so I can choose to allow it or not.**
+**When someone uses another badge on my home station I want CA to accept it automatically.**
 
-**When someone use another badge on my home station I want CA to not refund it so I do not have to care about it.**
+**When someone uses another badge on my home station I want CA to not refund it so I do not have to care about it.**
+
+### homeStation without badge handling
+
+**When I have charged my car with my homeStation I want to be notified so I can choose to refund it or not.**
+
+**When a colleague come to my home and want to charge his car I want to share my station with him so I can be refunded without impact on my benefit in kind.**
+
+User journey:
+1. The user goes to CA homeStation administration page
+1. The user click on the share button 
+1. The user enters an email to send the invitation
+1. The colleague receive the sharing mail
+1. The colleague accept the sharing
+1. The user sees identified users
+
+**When a colleague charged his car homeStation I want to be refunded without impact on my benefit in kind so I do not have to care about it.**
+
+User journey:
+1. The colleague approaches his badge to user's homeStation
+1. The colleague charges his car with user's homeStation
+1. The user goes to CA transaction history page
+1. The user clicks on the toggle 'home only'
+1. The user sees his pending transactions
+1. The user select the transaction to refund
+1. The user select the colleague email
+1. The user confirm his selection
+1. The user is not impacted with benefit in kind on his payroll statement
+1. The colleague goes to CA transaction history page
+1. The colleague clicks on the toggle 'home only'
+1. The colleague sees his transactions with **state refunded to party**
+1. The colleague is not refunded for this transaction
+1. The colleague is impacted with benefit in kind on his payroll statement
