@@ -70,7 +70,7 @@ User journey:
 1. The user charges his car
 1. The user goes to CA charge@Home page
 1. The user click on his homeStation
-1. The sees the detailed progression of the charging
+1. The sees the detailed progression of the current session
 
 **When a colleague uses his badge on my homeStation I want to be refunded without impact on my benefit in kind so I do not have to care about it.**
 
@@ -84,7 +84,7 @@ User journey:
 1. The colleague goes to CA transaction history page
 1. The colleague clicks on the toggle 'home only'
 1. The colleague sees his transactions with **state refunded to party**
-1. The colleague is not refunded for this charging session
+1. The colleague is not refunded for this transaction
 1. The colleague is impacted with benefit in kind on his payroll statement
 
 ### Foreigner usage of homeStation
