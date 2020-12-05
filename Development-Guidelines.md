@@ -46,4 +46,4 @@ Find below the golden rules that you have to go through for each PR:
   30. Keep your branch or pull request up to date with master-qa on daily basis
   31. Don't break Angular module dependencies: transactions depends on shared module but never on charging-stations
   32. Use only relative path imports in TypeScript
-  33. Maintain your absence in the shared calendar when you plan to be OOO (Charge-Angels holidays)
+  33. Maintain your absence in the shared calendar when you plan to be OoO (Charge-Angels holidays)
