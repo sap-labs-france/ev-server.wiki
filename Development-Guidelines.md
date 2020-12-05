@@ -12,7 +12,7 @@ Development environment is setup correctly.
 
 # Golden Rules
 
-Find below the updated golden rules that you have to go through for each PR:
+Find below the golden rules that you have to go through for each PR:
  
   1. Do not stack several big PR in parallel on the same topic (eg. Car, Smart Charging...)
   2. Schedule a short technical meeting with me before you start a task
